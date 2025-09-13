@@ -1,0 +1,8 @@
+path : C:\Users\matij\OneDrive\data
+train: images/train
+val: images/validation
+
+names:
+  0:  High Five
+  1:  Thumbs Up
+  2:  Fist Bump
